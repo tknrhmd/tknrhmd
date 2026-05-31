@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,ts,react,redux,jest)](https://skillicons.dev)
+
+[![My Skills](https://skillicons.dev/icons?i=ruby,python,rails,django,flask,nextjs,graphql)](https://skillicons.dev)
+
+[![My Skills](https://skillicons.dev/icons?i=aws,terraform,kubernetes,redis,mysql,linux,raspberrypi)](https://skillicons.dev)
